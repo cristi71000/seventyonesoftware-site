@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News: 71 Software</title>
+<meta name="description" content="New games, new levels and events from 71 Software.">
+<meta property="og:title" content="News: 71 Software">
+<meta property="og:description" content="New games, new levels and events from 71 Software.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seventyonesoftware.com/news/">
+<link rel="canonical" href="https://seventyonesoftware.com/news/">
+<meta name="theme-color" content="#141d33">
+<link rel="icon" href="/static/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<meta property="og:image" content="https://seventyonesoftware.com/static/og.jpg">
+<link rel="preload" href="/static/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/site.css">
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="mark" href="/" aria-label="71 Software home"><img src="/static/brand/mark-s.webp" alt="" width="112" height="66">Software</a><nav aria-label="Main"><a href="/#brickmoir">Brickmoir</a><a href="/#lettravia">Lettravia</a><a href="/#boltique">Boltique</a><a href="/news/">News</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav></header>
+<main id="main">
+<section class="page-head"><h1>News</h1><p>New games, new levels and events in our games.</p></section>
+<section class="posts"><article class="post" id="2026-12-18-boltique-santas-workshop" style="--bg:#7a5234;--fg:#fffdf8">
+<header><a href="/boltique/"><img class="icon" src="/media/boltique/icon.webp" alt="Boltique" width="72" height="72"></a><div><time datetime="2026-12-18">18 December 2026</time><h2>Santa&#x27;s Workshop is open in Boltique</h2></div></header>
+<p>Ten Christmas levels are waiting in Santa&#x27;s Workshop: festive plates to take apart, with a snowy workshop behind them.</p><p>The workshop opens once you&#x27;ve finished level 3, and it stays open until 6 January. Tap the Santa&#x27;s Workshop button on the home screen to start.</p>
+<div class="badges"><a class="badge" href="https://apps.apple.com/app/apple-store/id6839357809?pt=17558801&ct=website&mt=8"><img src="/static/badges/app-store.svg" alt="Download Boltique on the App Store" width="150" height="50"></a><a class="badge" href="https://play.google.com/store/apps/details?id=studio.ppl.boltique&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite"><img src="/static/badges/google-play.png" alt="Get Boltique on Google Play" width="169" height="50"></a></div>
+</article>
+</section>
+
+</main>
+<footer class="foot">
+<div><a class="mark" href="/" aria-label="71 Software home"><img src="/static/brand/mark-s.webp" alt="" width="112" height="66">Software</a><p>Mobile games, free on iPhone and Android.</p></div>
+<nav aria-label="Games"><a href="/brickmoir/">Brickmoir</a><a href="/lettravia/">Lettravia</a><a href="/boltique/">Boltique</a></nav>
+<nav aria-label="Studio"><a href="/news/">News</a><a href="/press/">Press kit</a><a href="/contact/">Contact</a><a href="mailto:seventyonesoftware@outlook.com">seventyonesoftware@outlook.com</a></nav>
+<nav aria-label="Privacy"><a href="/privacy/brickmoir/">Brickmoir privacy</a><a href="/privacy/lettravia/">Lettravia privacy</a><a href="/privacy/boltique/">Boltique privacy</a></nav>
+</footer>
+<script>
+(() => {
+	const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+	const vids = document.querySelectorAll('video[data-auto]');
+	document.documentElement.classList.toggle('js', !still && 'IntersectionObserver' in window);
+	if (!still && 'IntersectionObserver' in window) {
+		const reveal = new IntersectionObserver(es => es.forEach(x => x.isIntersecting && x.target.classList.add('in')), { threshold: .3 });
+		document.querySelectorAll('.world').forEach(w => reveal.observe(w));
+	}
+	if (!still && 'IntersectionObserver' in window) {
+		const io = new IntersectionObserver(es => es.forEach(x => {
+			const v = x.target;
+			if (x.isIntersecting) { if (v.preload === 'none') { v.preload = 'auto'; v.load(); } v.play().catch(() => {}); }
+			else v.pause();
+		}), { threshold: .25 });
+		vids.forEach(v => io.observe(v));
+	} else vids.forEach(v => v.controls = true);
+	document.querySelectorAll('[data-sound]').forEach(b => b.addEventListener('click', () => {
+		const v = b.parentElement.querySelector('video');
+		v.muted = false; v.currentTime = 0; v.controls = true; v.play(); b.remove();
+	}));
+})();
+</script>
+</body>
+</html>

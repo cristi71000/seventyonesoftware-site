@@ -2,8 +2,10 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get Lettravia</title><meta name="robots" content="noindex">
 <script>
+const src = (new URLSearchParams(location.search).get("src") || "").toLowerCase();
+const tag = /^[a-z0-9_-]{1,40}$/.test(src) ? src : "website";
 const ua = navigator.userAgent;
 const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-location.replace(ios ? "https://apps.apple.com/app/apple-store/id6840572720?pt=17558801&ct=website&mt=8" : /Android/.test(ua) ? "https://play.google.com/store/apps/details?id=studio.ppl.lettravia&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite" : "/lettravia/");
+location.replace((ios ? "https://apps.apple.com/app/apple-store/id6840572720?pt=17558801&ct=SRC&mt=8" : /Android/.test(ua) ? "https://play.google.com/store/apps/details?id=studio.ppl.lettravia&referrer=utm_source%3DSRC%26utm_medium%3Dsite" : "/lettravia/").replace("SRC", tag));
 </script></head>
 <body><p><a href="https://apps.apple.com/app/apple-store/id6840572720?pt=17558801&ct=website&mt=8">Lettravia on the App Store</a></p><p><a href="https://play.google.com/store/apps/details?id=studio.ppl.lettravia&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite">Lettravia on Google Play</a></p></body></html>
