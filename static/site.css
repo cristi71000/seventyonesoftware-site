@@ -50,16 +50,19 @@ h1, h2, h3 { line-height: 1; letter-spacing: -.025em; font-weight: 800; margin: 
 .hero { position: relative; min-height: 100svh; background: var(--night); color: var(--paper); overflow: hidden; display: grid; place-items: center; padding: 7rem var(--pad) 4rem; isolation: isolate; }
 .wall { position: absolute; inset: 0; z-index: -2; perspective: 1400px; }
 .wall-tilt { position: absolute; left: -30%; right: -30%; top: -45%; bottom: -45%; display: flex; justify-content: center; gap: clamp(.8rem, 1.6vw, 1.6rem); transform: rotateX(32deg) rotateZ(-16deg); }
-.col { display: flex; flex-direction: column; gap: clamp(.8rem, 1.6vw, 1.6rem); width: clamp(8.5rem, 14vw, 15rem); flex: 0 0 auto; animation: drift var(--t) linear infinite; animation-delay: var(--d); }
+.col { display: flex; flex-direction: column; align-self: flex-start; height: max-content; width: clamp(8.5rem, 14vw, 15rem); flex: 0 0 auto; animation: drift var(--t) linear infinite; animation-delay: var(--d); }
 .col:nth-child(even) { animation-direction: reverse; }
-.col img { border-radius: clamp(.8rem, 1.4vw, 1.5rem); width: 100%; }
+/* Spacing as a margin on every shot (not gap) so the two copies are exactly equal and -50% loops without a jump. */
+.col img { border-radius: clamp(.8rem, 1.4vw, 1.5rem); width: 100%; margin-bottom: clamp(.8rem, 1.6vw, 1.6rem); }
 @keyframes drift { to { transform: translateY(-50%); } }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -1;
-	background: radial-gradient(ellipse 50% 60% at 50% 50%, rgb(20 29 51 / .94), rgb(20 29 51 / .62) 70%, rgb(20 29 51 / .8)); }
+	background: radial-gradient(ellipse 50% 60% at 50% 50%, rgb(20 29 51 / .84), rgb(20 29 51 / .42) 70%, rgb(20 29 51 / .58)); }
 .hero-text { position: relative; z-index: 1; text-align: center; animation: rise 1.2s cubic-bezier(.2, .7, .2, 1) both; }
 .hero h1 { display: flex; flex-direction: column; align-items: center; }
-.logo-stage { position: relative; width: min(34rem, 82vw); margin: 0 auto; }
-.cubes { width: 100%; filter: drop-shadow(0 2rem 2.5rem rgb(0 0 0 / .5)); animation: bob 6s ease-in-out infinite; }
+.logo-stage { position: relative; width: min(34rem, 82vw); margin: 0 auto; animation: bob 6s ease-in-out infinite; }
+.cubes { width: 100%; filter: drop-shadow(0 2rem 2.5rem rgb(0 0 0 / .5)); animation: jiggle 5s ease-in-out 1.5s infinite; transform-origin: 50% 80%; }
+/* Mostly still, then a quick playful wobble every few seconds. */
+@keyframes jiggle { 0%, 82%, 100% { transform: none; } 85% { transform: rotate(-4deg) scale(1.04); } 88% { transform: rotate(3.5deg) scale(1.04); } 91% { transform: rotate(-2deg); } 94% { transform: rotate(1deg); } }
 .bit { position: absolute; width: clamp(2.2rem, 6vw, 4.2rem); filter: drop-shadow(0 .8rem 1rem rgb(0 0 0 / .4)); animation: bob 7s ease-in-out infinite; }
 .b0 { left: -16%; top: 4%; animation-delay: -1s; }
 .b1 { right: -12%; top: -6%; width: clamp(1.6rem, 4vw, 3rem); animation-delay: -3s; }
@@ -70,8 +73,13 @@ h1, h2, h3 { line-height: 1; letter-spacing: -.025em; font-weight: 800; margin: 
 .hero-text > p { font-size: clamp(1.15rem, 2.6vw, 1.6rem); margin: 1rem auto 2.5rem; max-width: 34ch; opacity: .9; }
 .hero-games { display: flex; justify-content: center; gap: clamp(1rem, 4vw, 2.5rem); flex-wrap: wrap; }
 .hero-games a { display: grid; justify-items: center; gap: .55rem; text-decoration: none; font-weight: 600; }
-.hero-games .icon { width: 4.5rem; height: 4.5rem; transition: transform .25s; }
-.hero-games a:hover .icon { transform: translateY(-.3rem) scale(1.06); }
+.hero-games .icon { width: 4.5rem; height: 4.5rem; transition: transform .25s; animation: hop 6s ease-in-out infinite; }
+.hero-games a:nth-child(2) .icon { animation-delay: 2s; }
+.hero-games a:nth-child(3) .icon { animation-delay: 4s; }
+.hero-games a:nth-child(4) .icon { animation-delay: 1s; }
+/* Each icon hops in turn, so one game at a time catches the eye. */
+@keyframes hop { 0%, 12%, 100% { transform: none; } 4% { transform: translateY(-.7rem) rotate(-4deg); } 8% { transform: translateY(0) scale(1.05, .95); } }
+.hero-games a:hover .icon { animation: none; transform: translateY(-.3rem) scale(1.06); }
 @keyframes rise { from { opacity: 0; transform: translateY(2rem) scale(.97); } }
 
 /* Game worlds on home: one full screen per game, in its own colours */
@@ -203,7 +211,7 @@ h1, h2, h3 { line-height: 1; letter-spacing: -.025em; font-weight: 800; margin: 
 @media (max-width: 520px) {
 	.top nav a:not([href="/press/"]):not([href="/contact/"]) { display: none; }
 	.hero { padding-top: 6rem; }
-	.hero::before { background: radial-gradient(ellipse 80% 45% at 50% 50%, rgb(20 29 51 / .94), rgb(20 29 51 / .7)); }
+	.hero::before { background: radial-gradient(ellipse 80% 45% at 50% 50%, rgb(20 29 51 / .86), rgb(20 29 51 / .5)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
