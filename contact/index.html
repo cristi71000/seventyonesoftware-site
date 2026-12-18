@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact: 71 Software</title>
+<meta name="description" content="Mobile games, free on iPhone and Android.">
+<meta property="og:title" content="Contact: 71 Software">
+<meta property="og:description" content="Mobile games, free on iPhone and Android.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seventyonesoftware.com/contact/">
+<meta name="theme-color" content="#141d33">
+<link rel="icon" href="/static/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<meta property="og:image" content="https://seventyonesoftware.com/static/og.jpg">
+<link rel="preload" href="/static/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/site.css">
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="mark" href="/" aria-label="71 Software home"><img src="/static/brand/mark-s.webp" alt="" width="112" height="66">Software</a><nav aria-label="Main"><a href="/#brickmoir">Brickmoir</a><a href="/#lettravia">Lettravia</a><a href="/#boltique">Boltique</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav></header>
+<main id="main">
+<section class="page-head"><h1>Say hello</h1>
+<p>Questions about a game, a bug to report, or a press or business enquiry:</p>
+<p class="mail"><a href="mailto:seventyonesoftware@outlook.com">seventyonesoftware@outlook.com</a></p>
+<p>Tell us which game and which phone you play on, and we'll get back to you.</p></section>
+
+</main>
+<footer class="foot">
+<div><a class="mark" href="/" aria-label="71 Software home"><img src="/static/brand/mark-s.webp" alt="" width="112" height="66">Software</a><p>Mobile games, free on iPhone and Android.</p></div>
+<nav aria-label="Games"><a href="/brickmoir/">Brickmoir</a><a href="/lettravia/">Lettravia</a><a href="/boltique/">Boltique</a></nav>
+<nav aria-label="Studio"><a href="/press/">Press kit</a><a href="/contact/">Contact</a><a href="mailto:seventyonesoftware@outlook.com">seventyonesoftware@outlook.com</a></nav>
+<nav aria-label="Privacy"><a href="/privacy/brickmoir/">Brickmoir privacy</a><a href="/privacy/lettravia/">Lettravia privacy</a><a href="/privacy/boltique/">Boltique privacy</a></nav>
+</footer>
+<script>
+(() => {
+	const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+	const vids = document.querySelectorAll('video[data-auto]');
+	document.documentElement.classList.toggle('js', !still && 'IntersectionObserver' in window);
+	if (!still && 'IntersectionObserver' in window) {
+		const reveal = new IntersectionObserver(es => es.forEach(x => x.isIntersecting && x.target.classList.add('in')), { threshold: .3 });
+		document.querySelectorAll('.world').forEach(w => reveal.observe(w));
+	}
+	if (!still && 'IntersectionObserver' in window) {
+		const io = new IntersectionObserver(es => es.forEach(x => {
+			const v = x.target;
+			if (x.isIntersecting) { if (v.preload === 'none') { v.preload = 'auto'; v.load(); } v.play().catch(() => {}); }
+			else v.pause();
+		}), { threshold: .25 });
+		vids.forEach(v => io.observe(v));
+	} else vids.forEach(v => v.controls = true);
+	document.querySelectorAll('[data-sound]').forEach(b => b.addEventListener('click', () => {
+		const v = b.parentElement.querySelector('video');
+		v.muted = false; v.currentTime = 0; v.controls = true; v.play(); b.remove();
+	}));
+})();
+</script>
+</body>
+</html>
