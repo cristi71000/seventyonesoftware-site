@@ -220,6 +220,18 @@ h1, h2, h3 { line-height: 1; letter-spacing: -.025em; font-weight: 800; margin: 
 .langs a { text-decoration: none; font-weight: 600; font-size: .95rem; padding: .3rem .8rem; border-radius: 99px; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); }
 .langs a[aria-current] { background: var(--fg); color: var(--bg); border-color: transparent; }
 
+/* New-games email list */
+.signup { text-align: center; padding: clamp(3rem, 8vw, 5rem) var(--pad); }
+.home .signup { background: var(--night); color: var(--paper); padding-top: 0; }
+.signup h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
+.signup p { max-width: 42ch; margin: .9rem auto 0; opacity: .85; }
+.signup form { display: flex; justify-content: center; gap: .6rem; flex-wrap: wrap; margin: 1.6rem auto 0; max-width: 32rem; }
+.signup input { flex: 1 1 15rem; min-width: 0; font: inherit; padding: .85rem 1.1rem; border-radius: 99px; border: 2px solid color-mix(in srgb, currentColor 30%, transparent); background: rgb(255 255 255 / .95); color: #141d33; }
+.signup button { font: 700 1rem "Bricolage", system-ui, sans-serif; padding: .85rem 1.5rem; border: 0; border-radius: 99px; cursor: pointer; background: var(--accent, #e8343a); color: var(--on-accent, #fff); }
+.signup button:hover { filter: brightness(1.08); }
+.signup .fine { font-size: .9rem; opacity: .7; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
 /* News */
 .posts { max-width: 46rem; margin: 2rem auto 0; padding: 0 var(--pad); display: grid; gap: 1.5rem; }
 .post { background: var(--bg, #fff); color: var(--fg, var(--ink)); border-radius: 1.75rem; padding: clamp(1.5rem, 4vw, 2.5rem); box-shadow: 0 1rem 2rem rgb(0 0 0 / .1); }
