@@ -83,7 +83,7 @@ h1, h2, h3 { line-height: 1; letter-spacing: -.025em; font-weight: 800; margin: 
 /* Each icon hops in turn, so one game at a time catches the eye. */
 @keyframes hop { 0%, 12%, 100% { transform: none; } 4% { transform: translateY(-.7rem) rotate(-4deg); } 8% { transform: translateY(0) scale(1.05, .95); } }
 .hero-games a:hover .icon { animation: none; transform: translateY(-.3rem) scale(1.06); }
-@keyframes rise { from { opacity: 0; transform: translateY(2rem) scale(.97); } }
+@keyframes rise { from { transform: translateY(2.5rem) scale(.96); } }  /* motion only: text stays readable even where animations never run */
 
 /* Game worlds on home: one full screen per game, in its own colours */
 .world { position: relative; min-height: 100svh; background: var(--bg); color: var(--fg); overflow: hidden; isolation: isolate;
