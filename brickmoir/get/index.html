@@ -6,6 +6,13 @@ const src = (new URLSearchParams(location.search).get("src") || "").toLowerCase(
 const tag = /^[a-z0-9_-]{1,40}$/.test(src) ? src : "website";
 const ua = navigator.userAgent;
 const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-location.replace((ios ? "https://apps.apple.com/app/apple-store/id6846536766?pt=17558801&ct=SRC&mt=8" : /Android/.test(ua) ? "/brickmoir/" : "/brickmoir/").replace("SRC", tag));
+const to = (ios ? "https://apps.apple.com/app/apple-store/id6846536766?pt=17558801&ct=SRC&mt=8" : /Android/.test(ua) ? "/brickmoir/" : "/brickmoir/").replace("SRC", tag);
+try {
+	if (!navigator.webdriver && !/bot\/|bot-|crawler|spider|facebookexternalhit|HeadlessChrome|Lighthouse/i.test(ua)) navigator.sendBeacon("https://cloudflareinsights.com/cdn-cgi/rum", JSON.stringify({
+		siteToken: "2e7cf138342849e4acaedfde92c2ec06", location: `https://seventyonesoftware.com/brickmoir/get/${tag}/${to.startsWith("https://apps.") ? "app-store" : to.startsWith("https://play.") ? "google-play" : "game-page"}/`,
+		pageloadId: "xxxxxxxx-xxxx-4xxx-8xxx-xxxxxxxxxxxx".replace(/x/g, () => (Math.random() * 16 | 0).toString(16)),
+		eventType: 1, nt: "navigate", startTime: Date.now(), versions: { js: "2026.10.1", timings: 2 }, st: 2 }));
+} catch {}
+location.replace(to);
 </script></head>
 <body><p><a href="https://apps.apple.com/app/apple-store/id6846536766?pt=17558801&ct=website&mt=8">Brickmoir on the App Store</a></p></body></html>
