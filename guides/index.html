@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guides: 71 Software</title>
+<meta name="description" content="Short lists of mobile games picked for one thing, from 71 Software.">
+<meta property="og:title" content="Guides: 71 Software">
+<meta property="og:description" content="Short lists of mobile games picked for one thing, from 71 Software.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seventyonesoftware.com/guides/">
+<link rel="canonical" href="https://seventyonesoftware.com/guides/">
+<meta name="theme-color" content="#141d33">
+<link rel="icon" href="/static/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<meta property="og:image" content="https://seventyonesoftware.com/static/og.jpg">
+<link rel="preload" href="/static/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/site.css">
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="mark" href="/" aria-label="71 Software home"><img src="/static/brand/mark-s.webp" alt="" width="112" height="66">Software</a><nav aria-label="Main"><a href="/#brickmoir">Brickmoir</a><a href="/#lettravia">Lettravia</a><a href="/#boltique">Boltique</a><a href="/news/">News</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav></header>
+<main id="main">
+<section class="page-head"><h1>Guides</h1><p>Short lists of mobile games picked for one thing, ours and other studios'.</p></section>
+<section class="posts"><article class="post"><p class="guide-icons"><img class="icon" src="/media/boltique/icon.webp" alt="Boltique" width="72" height="72"></p><h2><a href="/guides/screw-puzzle-games-no-timer/">Screw puzzle games with no timer</a></h2><p>Six screw and nuts-and-bolts puzzle games with no time limit, for iPhone and Android, and who each one suits.</p></article><article class="post"><p class="guide-icons"><img class="icon" src="/media/boltique/icon.webp" alt="Boltique" width="72" height="72"><img class="icon" src="/media/lettravia/icon.webp" alt="Lettravia" width="72" height="72"></p><h2><a href="/guides/cozy-offline-puzzle-games-iphone/">Cozy offline puzzle games for iPhone (no Wi-Fi needed)</a></h2><p>Seven calm puzzle games for iPhone that play without an internet connection, for flights, commutes and quiet evenings, and who each one suits.</p></article></section>
+
+</main>
+<footer class="foot">
+<div><a class="mark" href="/" aria-label="71 Software home"><img src="/static/brand/mark-s.webp" alt="" width="112" height="66">Software</a><p>Mobile games, free on iPhone and Android.</p></div>
+<nav aria-label="Games"><a href="/brickmoir/">Brickmoir</a><a href="/lettravia/">Lettravia</a><a href="/boltique/">Boltique</a></nav>
+<nav aria-label="Studio"><a href="/news/">News</a><a href="/guides/">Guides</a><a href="/press/">Press kit</a><a href="/contact/">Contact</a><a href="mailto:contact@seventyonesoftware.com">contact@seventyonesoftware.com</a></nav>
+<nav aria-label="Privacy"><a href="/privacy/">Website privacy</a><a href="/privacy/brickmoir/">Brickmoir privacy</a><a href="/privacy/lettravia/">Lettravia privacy</a><a href="/privacy/boltique/">Boltique privacy</a><a href="/credits/">Credits</a></nav>
+</footer>
+<script>
+(() => {
+	const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+	const vids = document.querySelectorAll('video[data-auto]');
+	document.documentElement.classList.toggle('js', !still && 'IntersectionObserver' in window);
+	if (!still && 'IntersectionObserver' in window) {
+		const reveal = new IntersectionObserver(es => es.forEach(x => x.isIntersecting && x.target.classList.add('in')), { threshold: .3 });
+		document.querySelectorAll('.world').forEach(w => reveal.observe(w));
+	}
+	if (!still && 'IntersectionObserver' in window) {
+		const io = new IntersectionObserver(es => es.forEach(x => {
+			const v = x.target;
+			if (x.isIntersecting) { if (v.preload === 'none') { v.preload = 'auto'; v.load(); } v.play().catch(() => {}); }
+			else v.pause();
+		}), { threshold: .25 });
+		vids.forEach(v => io.observe(v));
+	} else vids.forEach(v => v.controls = true);
+	document.querySelectorAll('[data-sound]').forEach(b => b.addEventListener('click', () => {
+		const v = b.parentElement.querySelector('video');
+		v.muted = false; v.currentTime = 0; v.controls = true; v.play(); b.remove();
+	}));
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2e7cf138342849e4acaedfde92c2ec06"}'></script>
+</body>
+</html>

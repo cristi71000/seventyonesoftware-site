@@ -227,8 +227,8 @@ h1, h2, h3 { line-height: 1; letter-spacing: -.025em; font-weight: 800; margin: 
 .signup p { max-width: 42ch; margin: .9rem auto 0; opacity: .85; }
 .signup form { display: flex; justify-content: center; gap: .6rem; flex-wrap: wrap; margin: 1.6rem auto 0; max-width: 32rem; }
 .signup input { flex: 1 1 15rem; min-width: 0; font: inherit; padding: .85rem 1.1rem; border-radius: 99px; border: 2px solid color-mix(in srgb, currentColor 30%, transparent); background: rgb(255 255 255 / .95); color: #141d33; }
-.signup button { font: 700 1rem "Bricolage", system-ui, sans-serif; padding: .85rem 1.5rem; border: 0; border-radius: 99px; cursor: pointer; background: var(--accent, #e8343a); color: var(--on-accent, #fff); }
-.signup button:hover { filter: brightness(1.08); }
+.signup button, .button { display: inline-block; text-decoration: none; font: 700 1rem "Bricolage", system-ui, sans-serif; padding: .85rem 1.5rem; border: 0; border-radius: 99px; cursor: pointer; background: var(--accent, #e8343a); color: var(--on-accent, #fff); }
+.signup button:hover, .button:hover { filter: brightness(1.08); }
 .signup .fine { font-size: .9rem; opacity: .7; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
@@ -240,6 +240,14 @@ h1, h2, h3 { line-height: 1; letter-spacing: -.025em; font-weight: 800; margin: 
 .post h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin-top: .2rem; }
 .post p { font-size: 1.1rem; max-width: 60ch; }
 .post .badges { margin-top: 1.25rem; }
+
+.entry .wide { display: block; width: calc(100% + 2 * clamp(1.5rem, 4vw, 2.5rem)); max-width: none; height: auto; margin: calc(-1 * clamp(1.5rem, 4vw, 2.5rem)) calc(-1 * clamp(1.5rem, 4vw, 2.5rem)) 1.5rem; border-radius: 1.75rem 1.75rem 0 0; }
+.guide-icons { display: flex; gap: .6rem; margin: 0 0 1rem; }
+.guide-icons img { width: 3.5rem; height: 3.5rem; border-radius: .9rem; }
+.entry h2 { font-size: clamp(1.4rem, 3.5vw, 1.9rem); margin: 0 0 .5rem; }
+.entry .meta { font-size: .95rem; font-weight: 600; opacity: .75; }
+.entry .links a { font-weight: 700; }
+.page-head.guide > p.fine { font-style: italic; opacity: .8; font-size: 1rem; }
 
 /* Text pages */
 .prose { max-width: 40rem; }
