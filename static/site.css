@@ -335,3 +335,50 @@ h1, h2, h3 { line-height: 1; letter-spacing: -.025em; font-weight: 800; margin: 
 	html { scroll-behavior: auto; }
 	*, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Words-from-letters helper (/ro/cuvinte-din-litere/): the tool on the game's colours, letters as the game's tiles */
+.words-tool { background: var(--bg); color: var(--fg); padding: clamp(2rem, 6vw, 4rem) var(--side) clamp(2rem, 5vw, 3rem); }
+.words-tool > * { max-width: calc(46rem - 2 * var(--pad)); margin-left: auto; margin-right: auto; }
+.words-tool h1 { font-size: clamp(2.6rem, 8vw, 5rem); margin-top: 0; margin-bottom: 1rem; }
+.words-tool .lede { font-size: 1.2rem; margin-top: 0; margin-bottom: 1.75rem; }
+.words-tool label { display: block; font-weight: 700; margin-bottom: .5rem; }
+#words-in { display: block; width: 100%; font: 700 clamp(1.5rem, 5vw, 2rem) "Bricolage", system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; padding: .8rem 1.2rem; border: 3px solid #1b2550; border-radius: 1.1rem; background: #fff; color: #1b2550; box-shadow: 0 .3rem 0 #1b2550; }
+#words-in::placeholder { text-transform: none; letter-spacing: 0; font-weight: 500; color: #7a84a0; }
+#words-in:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.words-tiles { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-top: 1rem; }
+.words-tiles:empty { display: none; }
+.words-tiles span { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: .7rem; background: #fff; border: 2px solid #1b2550; box-shadow: 0 .2rem 0 #1b2550; font-weight: 800; font-size: 1.35rem; text-transform: uppercase; color: var(--tile); animation: tile .25s cubic-bezier(.3, 1.6, .5, 1) both; }
+.words-tiles span:nth-child(5n+1) { --tile: #e33d62; }
+.words-tiles span:nth-child(5n+2) { --tile: #f29b12; }
+.words-tiles span:nth-child(5n+3) { --tile: #2a7fde; }
+.words-tiles span:nth-child(5n+4) { --tile: #27a352; }
+.words-tiles span:nth-child(5n+5) { --tile: #8e52d6; }
+.words-tiles[data-count]:not([data-count=""])::after { content: attr(data-count); font-weight: 600; opacity: .8; margin-left: .4rem; }
+@keyframes tile { from { transform: scale(.4); opacity: 0; } }
+.words-tool .hint { font-size: .95rem; opacity: .9; margin-bottom: 0; }
+.words-results { max-width: 46rem; margin: 0 auto; padding: 1.5rem var(--pad) 0; }
+.words-results:not(:has(#words-out > *)) { padding-top: .5rem; }
+.words-status { font-weight: 700; font-size: 1.2rem; margin: 0 0 1rem; }
+.words-status:empty { display: none; }
+.words-lens { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 1.25rem; }
+.words-lens[hidden] { display: none; }
+.words-lens button, .try { font: 600 .95rem "Bricolage", system-ui, sans-serif; padding: .5rem 1rem; border-radius: 99px; border: 2px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; }
+.words-lens button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.words-group { margin-bottom: 1.5rem; }
+.words-group h3 { font-size: 1.1rem; letter-spacing: 0; margin-bottom: .6rem; }
+.words-group p { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; }
+.words-group span { background: #fff; border: 1px solid var(--line); border-radius: .6rem; padding: .2rem .6rem; font-size: 1.05rem; }
+.words-group.full span { background: #ffd23f; border-color: #e0b520; color: #1b2550; font-weight: 700; }
+.words-text h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 2.2rem 0 .8rem; }
+.words-text > p:first-of-type { font-size: inherit; }
+.try:hover, .words-lens button:hover { background: var(--ink); color: var(--paper); }
+.words-game { display: grid; grid-template-columns: 11rem 1fr; gap: clamp(1.25rem, 4vw, 2.25rem); align-items: center; margin-bottom: clamp(3rem, 8vw, 5rem); }
+.words-game img { width: 100%; border-radius: 1.2rem; box-shadow: 0 .6rem 1.4rem rgb(0 0 0 / .25); }
+.words-game h2 { margin-bottom: .8rem; }
+@media (max-width: 520px) {
+	.words-game { grid-template-columns: 1fr; }
+	.words-game img { width: 9rem; }
+}
+@media (prefers-reduced-motion: reduce) { .words-tiles span { animation: none; } }
+.about aside p.helper-link { margin-top: 1rem; }
+.about aside p.helper-link a { font-weight: 800; }

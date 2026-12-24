@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuvinte din litere: găsește cuvintele din literele tale</title>
+<meta name="description" content="Scrie literele pe care le ai și vezi toate cuvintele românești care se formează din ele, de la cele mai lungi. Merge și fără diacritice.">
+<meta property="og:title" content="Cuvinte din litere: găsește cuvintele din literele tale">
+<meta property="og:description" content="Scrie literele pe care le ai și vezi toate cuvintele românești care se formează din ele, de la cele mai lungi. Merge și fără diacritice.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seventyonesoftware.com/ro/cuvinte-din-litere/">
+<link rel="canonical" href="https://seventyonesoftware.com/ro/cuvinte-din-litere/">
+<meta name="theme-color" content="#141d33">
+<link rel="icon" href="/static/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<meta property="og:image" content="https://seventyonesoftware.com/press/lettravia/lettravia-feature-graphic.png">
+<link rel="preload" href="/static/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/site.css">
+</head>
+<body class="plain words">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="mark" href="/" aria-label="71 Software home"><img src="/static/brand/mark-s.webp" alt="" width="112" height="66">Software</a><nav aria-label="Main"><a href="/#brickmoir">Brickmoir</a><a href="/#lettravia">Lettravia</a><a href="/#boltique">Boltique</a><a href="/news/">News</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav></header>
+<main id="main">
+<section class="words-tool" style="--bg:#1d77dc;--fg:#ffffff;--accent:#ffd23f;--on-accent:#1b2550">
+<h1>Cuvinte din litere</h1>
+<p class="lede">Scrie literele pe care le ai și vezi ce cuvinte se pot forma din ele, de la cele mai lungi la cele mai scurte.</p>
+<label for="words-in">Literele tale</label>
+<input id="words-in" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="40" placeholder="de exemplu: sarpe">
+<div id="words-tiles" class="words-tiles" aria-hidden="true"></div>
+<p class="hint">Până la 12 litere, în orice ordine. Poți scrie și fără diacritice: a găsește și ă, â, i găsește î, s găsește ș, t găsește ț.</p>
+</section>
+<section class="words-results">
+<p id="words-status" class="words-status" role="status" aria-live="polite"></p>
+<div id="words-lens" class="words-lens" role="group" aria-label="Lungimea cuvintelor" hidden></div>
+<div id="words-out"></div>
+</section>
+<section class="page-head words-text"><h2>Cum se folosește</h2><p>Scrie literele în căsuță, în orice ordine. Cuvintele apar pe măsură ce scrii, grupate după numărul de litere, cu cele mai lungi primele.</p><p>Fiecare literă se folosește o singură dată. Dacă ai un singur A, nu vei vedea cuvinte cu doi de A. Dacă ai doi, scrie-l de două ori.</p><p>Cauți doar cuvinte de o anumită lungime, de exemplu pentru un rebus? Alege numărul de litere din butoanele de deasupra listei.</p><h2>Două exemple</h2><p><strong>SARPE.</strong> Ai scris fără diacritice, dar găsești și șarpe, presă sau păr. Cele mai lungi cuvinte folosesc toate cele cinci litere: șarpe, separ, spera, presă. Urmează cele de patru litere, ca pare, sare sau sper, apoi cele de trei și de două.</p><p><button type="button" class="try" data-try="sarpe">Încearcă SARPE</button></p><p><strong>MANCARE.</strong> Literele au doi de A, așa că apar și mâncare sau cameră, care au nevoie de amândoi. Sunt peste o sută de cuvinte, de la rămâne și carne până la mare și cer.</p><p><button type="button" class="try" data-try="mancare">Încearcă MANCARE</button></p><h2>Anagrame sau cuvinte din litere?</h2><p>O anagramă folosește toate literele, doar în altă ordine: din ROMA ies amor, maro și mora. Cuvintele din litere pot folosi și doar o parte din ele: din aceleași litere ies mar, măr, ram sau om.</p><p>În listă, anagramele sunt primul grup, cel marcat „cu toate literele tale”.</p></section>
+<section class="posts"><article class="post words-game" style="--bg:#1d77dc;--fg:#ffffff;--accent:#ffd23f;--on-accent:#1b2550">
+<img src="/media/lettravia/ro/01-swipe.webp" alt="Lettravia: roata cu literele S, A, R, P, E și careul cu cuvintele pare și prea" width="600" height="1304" loading="lazy">
+<div><h2>Îți plac jocurile cu litere?</h2><p>În Lettravia glisezi degetul peste literele de pe o roată și formezi cuvinte care umplu un careu. 1.000 de niveluri în română și alte patru limbi, plus un Puzzle al zilei.</p><p>Gratuit, cu reclame, pe Android.</p><p class="links"><a class="button" href="https://play.google.com/store/apps/details?id=studio.ppl.lettravia&amp;referrer=utm_source%3Dcuvinte%26utm_medium%3Dsite&amp;hl=ro">Joacă Lettravia</a></p></div>
+</article></section>
+<script type="application/json" id="words-cfg">{"lang": "ro", "fold": {"ă": "a", "â": "a", "î": "i", "ș": "s", "ş": "s", "ț": "t", "ţ": "t"}, "min": 2, "max": 12, "ui": {"loading": "Se încarcă lista de cuvinte…", "failed": "Lista de cuvinte nu s-a încărcat. Verifică internetul și mai scrie o literă.", "none": "Niciun cuvânt din aceste litere. Încearcă să adaugi o vocală.", "count": {"one": "Un cuvânt", "few": "{n} cuvinte", "other": "{n} de cuvinte"}, "all": "Toate", "lenShort": "{n} litere", "group": "{n} litere", "groupAll": "{n} litere, cu toate literele tale", "used": "{n} din {max}"}, "param": "litere", "list": "/ro/cuvinte-din-litere/cuvinte.txt", "freq": "/ro/cuvinte-din-litere/frecvente.txt"}</script>
+<script src="/static/words.js" defer></script>
+
+</main>
+<footer class="foot">
+<div><a class="mark" href="/" aria-label="71 Software home"><img src="/static/brand/mark-s.webp" alt="" width="112" height="66">Software</a><p>Mobile games, free on iPhone and Android.</p></div>
+<nav aria-label="Games"><a href="/brickmoir/">Brickmoir</a><a href="/lettravia/">Lettravia</a><a href="/boltique/">Boltique</a></nav>
+<nav aria-label="Studio"><a href="/news/">News</a><a href="/guides/">Guides</a><a href="/press/">Press kit</a><a href="/contact/">Contact</a><a href="mailto:contact@seventyonesoftware.com">contact@seventyonesoftware.com</a></nav>
+<nav aria-label="Privacy"><a href="/privacy/">Website privacy</a><a href="/privacy/brickmoir/">Brickmoir privacy</a><a href="/privacy/lettravia/">Lettravia privacy</a><a href="/privacy/boltique/">Boltique privacy</a><a href="/credits/">Credits</a></nav>
+</footer>
+<script>
+(() => {
+	const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+	const vids = document.querySelectorAll('video[data-auto]');
+	document.documentElement.classList.toggle('js', !still && 'IntersectionObserver' in window);
+	if (!still && 'IntersectionObserver' in window) {
+		const reveal = new IntersectionObserver(es => es.forEach(x => x.isIntersecting && x.target.classList.add('in')), { threshold: .3 });
+		document.querySelectorAll('.world').forEach(w => reveal.observe(w));
+	}
+	if (!still && 'IntersectionObserver' in window) {
+		const io = new IntersectionObserver(es => es.forEach(x => {
+			const v = x.target;
+			if (x.isIntersecting) { if (v.preload === 'none') { v.preload = 'auto'; v.load(); } v.play().catch(() => {}); }
+			else v.pause();
+		}), { threshold: .25 });
+		vids.forEach(v => io.observe(v));
+	} else vids.forEach(v => v.controls = true);
+	document.querySelectorAll('[data-sound]').forEach(b => b.addEventListener('click', () => {
+		const v = b.parentElement.querySelector('video');
+		v.muted = false; v.currentTime = 0; v.controls = true; v.play(); b.remove();
+	}));
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2e7cf138342849e4acaedfde92c2ec06"}'></script>
+</body>
+</html>
