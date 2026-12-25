@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wörter aus Buchstaben bilden: alle Wörter aus deinen Buchstaben finden</title>
+<meta name="description" content="Gib deine Buchstaben ein und sieh alle deutschen Wörter, die sich daraus bilden lassen, die längsten zuerst. Für Buchstabensalat, Anagramme und Wortspiele.">
+<meta property="og:title" content="Wörter aus Buchstaben bilden: alle Wörter aus deinen Buchstaben finden">
+<meta property="og:description" content="Gib deine Buchstaben ein und sieh alle deutschen Wörter, die sich daraus bilden lassen, die längsten zuerst. Für Buchstabensalat, Anagramme und Wortspiele.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seventyonesoftware.com/de/woerter-aus-buchstaben-bilden/">
+<link rel="canonical" href="https://seventyonesoftware.com/de/woerter-aus-buchstaben-bilden/">
+<meta name="theme-color" content="#141d33">
+<link rel="icon" href="/static/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<meta property="og:image" content="https://seventyonesoftware.com/press/lettravia/lettravia-feature-graphic.png">
+<link rel="alternate" hreflang="de" href="https://seventyonesoftware.com/de/woerter-aus-buchstaben-bilden/">
+<link rel="alternate" hreflang="ro" href="https://seventyonesoftware.com/ro/cuvinte-din-litere/">
+<link rel="preload" href="/static/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/site.css">
+</head>
+<body class="plain words">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="mark" href="/" aria-label="71 Software home"><img src="/static/brand/mark-s.webp" alt="" width="112" height="66">Software</a><nav aria-label="Main"><a href="/#brickmoir">Brickmoir</a><a href="/#lettravia">Lettravia</a><a href="/#boltique">Boltique</a><a href="/news/">News</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav></header>
+<main id="main">
+<section class="words-tool" style="--bg:#1d77dc;--fg:#ffffff;--accent:#ffd23f;--on-accent:#1b2550">
+<h1>Wörter aus Buchstaben bilden</h1>
+<p class="lede">Tipp deine Buchstaben ein und sieh sofort, welche Wörter darin stecken, von den längsten bis zu den kürzesten.</p>
+<label for="words-in">Deine Buchstaben</label>
+<input id="words-in" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="40" placeholder="zum Beispiel: garten">
+<div id="words-tiles" class="words-tiles" aria-hidden="true"></div>
+<p class="hint">Bis zu 12 Buchstaben, in beliebiger Reihenfolge. Hast du ä, ö oder ü, dann tipp sie auch so: Ein a findet kein ä. Statt ß geht auch ss.</p>
+</section>
+<section class="words-results">
+<p id="words-status" class="words-status" role="status" aria-live="polite"></p>
+<div id="words-lens" class="words-lens" role="group" aria-label="Wortlänge" hidden></div>
+<div id="words-out"></div>
+</section>
+<section class="page-head words-text"><h2>So geht&#x27;s</h2><p>Tipp deine Buchstaben in das Feld, egal in welcher Reihenfolge. Die Wörter erscheinen schon beim Tippen, nach Länge sortiert: oben die längsten, und in jeder Länge die gebräuchlichen Wörter vor den seltenen.</p><p>Jeder Buchstabe zählt nur einmal. Hast du ein E, zeigt die Liste keine Wörter mit zwei E. Hast du zwei, tipp es zweimal.</p><p>Du brauchst ein Wort mit einer bestimmten Länge, etwa für ein Kreuzworträtsel? Dann wähl über der Liste die Zahl der Buchstaben aus.</p><h2>Zwei Beispiele</h2><p><strong>GARTEN.</strong> Mit allen sechs Buchstaben findest du Garten, tragen, ragten und anregt. Danach kommen Wörter wie Agent, Arten und getan, dann gern, Rang und Tag. Am Ende stehen über 70 Wörter in der Liste.</p><p><button type="button" class="try" data-try="garten">GARTEN ausprobieren</button></p><p><strong>STRASSE.</strong> Ob du ß oder ss tippst, ist egal: Aus STRASSE wird die Straße, das einzige Wort mit allen sieben Buchstaben. Mit sechs Buchstaben gibt es Stress und Trasse, mit fünf zum Beispiel die Tasse, mit vier erst, Rest und Rast.</p><p><button type="button" class="try" data-try="strasse">STRASSE ausprobieren</button></p><h2>Anagramm, Buchstabensalat oder Wörter finden?</h2><p>Ein Anagramm benutzt alle Buchstaben, nur in anderer Reihenfolge: Aus GARTEN wird tragen oder ragten. Beim Buchstabensalat ist es genauso, nur suchst du dort das eine Wort, das sich hinter den durcheinandergewürfelten Buchstaben versteckt.</p><p>Wörter aus Buchstaben bilden heißt dagegen, dass du auch nur einen Teil der Buchstaben nehmen darfst. Aus GARTEN bekommst du dann auch Tag, Rat oder gern.</p><p>In der Liste stehen die Anagramme ganz oben, in der Gruppe „mit allen deinen Buchstaben“.</p><p class="words-langs">In anderen Sprachen: <a href="/ro/cuvinte-din-litere/" lang="ro" hreflang="ro">Cuvinte din litere</a> (Română)</p></section>
+<section class="posts"><article class="post words-game" style="--bg:#1d77dc;--fg:#ffffff;--accent:#ffd23f;--on-accent:#1b2550">
+<img src="/media/lettravia/de/01-swipe.webp" alt="Lettravia: das Rad mit den Buchstaben C, H, S, T, I und das Kreuzworträtsel mit HIT und SICHT" width="600" height="1304" loading="lazy">
+<div><h2>Lust auf ein Wortspiel?</h2><p>In Lettravia wischst du über die Buchstaben auf einem Rad und bildest Wörter, die ein Kreuzworträtsel füllen. 1.000 Level auf Deutsch und in vier weiteren Sprachen, dazu jeden Tag ein Tagesrätsel.</p><p>Kostenlos, mit Werbung, für Android.</p><p class="links"><a class="button" href="https://play.google.com/store/apps/details?id=studio.ppl.lettravia&amp;referrer=utm_source%3Dwoerter%26utm_medium%3Dsite&amp;hl=de">Lettravia spielen</a></p></div>
+</article></section>
+<script type="application/json" id="words-cfg">{"lang": "de", "fold": {"ß": "ss", "ẞ": "ss"}, "min": 2, "max": 12, "ui": {"loading": "Die Wortliste wird geladen…", "failed": "Die Wortliste konnte nicht geladen werden. Prüf deine Verbindung und tipp noch einen Buchstaben.", "none": "Aus diesen Buchstaben lässt sich kein Wort bilden. Versuch es mit einem Vokal mehr.", "count": {"one": "Ein Wort", "other": "{n} Wörter"}, "all": "Alle", "lenShort": "{n} Buchstaben", "group": "{n} Buchstaben", "groupAll": "{n} Buchstaben, mit allen deinen Buchstaben", "used": "{n} von {max}"}, "param": "buchstaben", "list": "/de/woerter-aus-buchstaben-bilden/woerter.txt", "freq": "/de/woerter-aus-buchstaben-bilden/haeufigkeit.txt"}</script>
+<script src="/static/words.js" defer></script>
+
+</main>
+<footer class="foot">
+<div><a class="mark" href="/" aria-label="71 Software home"><img src="/static/brand/mark-s.webp" alt="" width="112" height="66">Software</a><p>Mobile games, free on iPhone and Android.</p></div>
+<nav aria-label="Games"><a href="/brickmoir/">Brickmoir</a><a href="/lettravia/">Lettravia</a><a href="/boltique/">Boltique</a></nav>
+<nav aria-label="Studio"><a href="/news/">News</a><a href="/guides/">Guides</a><a href="/press/">Press kit</a><a href="/contact/">Contact</a><a href="mailto:contact@seventyonesoftware.com">contact@seventyonesoftware.com</a></nav>
+<nav aria-label="Privacy"><a href="/privacy/">Website privacy</a><a href="/privacy/brickmoir/">Brickmoir privacy</a><a href="/privacy/lettravia/">Lettravia privacy</a><a href="/privacy/boltique/">Boltique privacy</a><a href="/credits/">Credits</a></nav>
+</footer>
+<script>
+(() => {
+	const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+	const vids = document.querySelectorAll('video[data-auto]');
+	document.documentElement.classList.toggle('js', !still && 'IntersectionObserver' in window);
+	if (!still && 'IntersectionObserver' in window) {
+		const reveal = new IntersectionObserver(es => es.forEach(x => x.isIntersecting && x.target.classList.add('in')), { threshold: .3 });
+		document.querySelectorAll('.world').forEach(w => reveal.observe(w));
+	}
+	if (!still && 'IntersectionObserver' in window) {
+		const io = new IntersectionObserver(es => es.forEach(x => {
+			const v = x.target;
+			if (x.isIntersecting) { if (v.preload === 'none') { v.preload = 'auto'; v.load(); } v.play().catch(() => {}); }
+			else v.pause();
+		}), { threshold: .25 });
+		vids.forEach(v => io.observe(v));
+	} else vids.forEach(v => v.controls = true);
+	document.querySelectorAll('[data-sound]').forEach(b => b.addEventListener('click', () => {
+		const v = b.parentElement.querySelector('video');
+		v.muted = false; v.currentTime = 0; v.controls = true; v.play(); b.remove();
+	}));
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2e7cf138342849e4acaedfde92c2ec06"}'></script>
+</body>
+</html>
