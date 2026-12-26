@@ -115,6 +115,10 @@ h1, h2, h3 { line-height: 1; letter-spacing: -.025em; font-weight: 800; margin: 
 .badge { display: block; border-radius: .6rem; transition: transform .2s; }
 .badge:hover { transform: translateY(-2px); }
 .badge img { height: 3.2rem; width: auto; }
+.badges.soon { align-items: center; gap: .6rem 1.2rem; }
+.badges.soon p { margin: 0; font-weight: 800; font-size: 1.3rem; }
+.finale .badges.soon p { display: none; }
+.finale .badges.soon .button { background: var(--on-accent); color: var(--accent); }
 
 /* Game page: the whole page lives in the game's colours */
 .game { background: var(--bg); color: var(--fg); }
