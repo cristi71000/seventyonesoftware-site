@@ -29,6 +29,8 @@ body {
 	overflow-x: hidden;
 }
 img, video { display: block; max-width: 100%; height: auto; }
+/* Tilted bands (the ticker) may poke past the screen edge; clip them so phones don't zoom out */
+main { overflow-x: clip; }
 a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 6px; }
