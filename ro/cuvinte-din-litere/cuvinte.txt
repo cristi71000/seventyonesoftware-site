@@ -14,7 +14,7 @@
 # Nicu Buculei, Catalin Francu (http://dexonline.ro), Ionel Mugurel Ciobica, Mihai Budiu.
 # GPL 2.0/LGPL 2.1/MPL 1.1 tri-license; this file is used and distributed under MPL 1.1.
 #
-# Changes (71 Software, 2026-12-24): every word form the .aff rules make from the .dic stems, written out;
+# Changes (71 Software, 2026-12-28): every word form the .aff rules make from the .dic stems, written out;
 # kept 2-12 letters with a vowel, lower case, with ș ț for ş ţ; kept every stem and the other forms found in
 # wordfreq 3.1.1's Romanian data; removed blocked and reviewed-out words. Sorted and front-coded:
 # each line is how many leading letters it shares with the line before (0-9), then the rest.
@@ -1714,8 +1714,7 @@
 3ctiv
 4ă
 4ție
-3das
-5și
+3dași
 3e
 4m
 4re
@@ -15841,8 +15840,6 @@
 5uță
 5ându
 5ă
-4nd
-6u
 3tinaș
 8i
 9i
@@ -28672,9 +28669,6 @@
 3uleț
 4ț
 3viseriat
-4ăsăresc
-8ie
-9ndu
 3ând
 6u
 3ătură
@@ -29409,23 +29403,7 @@
 2ți
 4va
 1ă
-2ca
-4i
-4m
-4re
-5ă
-6m
-6ți
-4se
-6m
-6ră
-8m
-8ți
-6și
-6ți
-4u
-4și
-3i
+2ci
 4os
 4ula
 7r
@@ -29445,14 +29423,6 @@
 7i
 6ă
 3ând
-3ă
-4lău
-4m
-4niu
-4rare
-5esc
-5indu
-5ându
 2dea
 5i
 5m
@@ -46091,7 +46061,6 @@
 3e
 4a
 5scă
-4fox
 4le
 5or
 4sc
@@ -51127,7 +51096,6 @@
 5ț
 3voacă
 3zuire
-1mail
 1nais
 3tostom
 2om
@@ -83957,8 +83925,7 @@
 3lu
 5m
 3onidă
-3si
-5c
+3sic
 6ola
 5e
 5nă
@@ -86082,21 +86049,6 @@
 4icato
 4ă
 2ș
-3ai
-4m
-4re
-5ă
-6m
-6ți
-4se
-6m
-6ră
-8m
-8ți
-6și
-6ți
-4u
-4și
 3c
 4ai
 5m
@@ -86138,10 +86090,6 @@
 3te
 3ând
 6u
-3ălău
-4m
-4toare
-5ură
 2țiană
 4goaică
 6i
@@ -100648,9 +100596,6 @@
 9re
 9t
 9tă
-5ărare
-7indu
-7ându
 4delnițat
 6re
 5indu
@@ -109054,10 +108999,7 @@
 8re
 8t
 9ă
-4șare
-6t
-7ă
-5care
+4șcare
 7t
 8ă
 4țigăiat
@@ -111662,7 +111604,6 @@
 6ulare
 9t
 9tă
-6ăcărat
 5firare
 9t
 9tă
@@ -119749,10 +119690,7 @@
 9și
 7și
 6ut
-4ăcărare
-9t
-9tă
-5lire
+4ălire
 7seți
 3ei
 4răm
