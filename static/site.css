@@ -28,6 +28,7 @@ body {
 	font-optical-sizing: auto;
 	overflow-x: hidden;
 }
+:lang(zh-Hant) { font-family: "Bricolage", "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", system-ui, sans-serif; }
 img, video { display: block; max-width: 100%; height: auto; }
 /* Tilted bands (the ticker) may poke past the screen edge; clip them so phones don't zoom out */
 main { overflow-x: clip; }
