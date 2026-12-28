@@ -61,7 +61,7 @@ function index(words, fold, lang, bands = []) {
 
 if (typeof module !== "undefined") module.exports = { decode, decodeBands, folder, letters, index };
 
-if (typeof document !== "undefined") {
+if (typeof document !== "undefined" && document.getElementById("words-cfg")) {
 	const cfg = JSON.parse(document.getElementById("words-cfg").textContent);
 	const ui = cfg.ui, fold = folder(cfg.fold), plural = new Intl.PluralRules(cfg.lang);
 	const $ = (id) => document.getElementById(id);
