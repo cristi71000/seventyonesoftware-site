@@ -253,6 +253,13 @@ h1, h2, h3 { line-height: 1; letter-spacing: -.025em; font-weight: 800; margin: 
 .post h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin-top: .2rem; }
 .post p { font-size: 1.1rem; max-width: 60ch; }
 .post .badges { margin-top: 1.25rem; }
+.post-pic { float: right; width: min(12rem, 34%); height: auto; margin: 0 0 1rem 1.5rem; border-radius: 1rem; }
+.post:has(.post-pic) { display: flow-root; }
+@media (max-width: 520px) {
+	.post:has(.post-pic) { display: flex; flex-direction: column; }
+	.post-pic { order: 1; width: 62%; margin: 1rem auto 0; }
+	.post .badges { order: 2; }
+}
 
 .entry .wide { display: block; width: calc(100% + 2 * clamp(1.5rem, 4vw, 2.5rem)); max-width: none; height: auto; margin: calc(-1 * clamp(1.5rem, 4vw, 2.5rem)) calc(-1 * clamp(1.5rem, 4vw, 2.5rem)) 1.5rem; border-radius: 1.75rem 1.75rem 0 0; }
 .guide-icons { display: flex; gap: .6rem; margin: 0 0 1rem; }
